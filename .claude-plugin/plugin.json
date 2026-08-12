@@ -1,0 +1,7 @@
+{
+  "name": "mixtaped",
+  "description": "Build long, vibe-coherent YouTube Music playlists. Claude curates the tracklist in chat; a bundled Python script builds it in your account.",
+  "version": "1.0.0",
+  "author": { "name": "Brandon Collins" },
+  "keywords": ["music", "playlist", "youtube-music", "curation"]
+}

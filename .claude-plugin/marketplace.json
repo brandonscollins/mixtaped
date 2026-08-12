@@ -1,0 +1,11 @@
+{
+  "name": "mixtaped",
+  "owner": { "name": "Brandon Collins" },
+  "plugins": [
+    {
+      "name": "mixtaped",
+      "source": "./",
+      "description": "Build long, vibe-coherent YouTube Music playlists from a vibe or a seed song."
+    }
+  ]
+}
